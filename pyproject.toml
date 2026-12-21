@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "glm53-vendor-verifier"
+version = "1.0.0"
+description = "GLM-5.3 vendor verifier: contract, feature, cache, token metering, quality and identity checks for GLM-5.3 API endpoints (inspired by MoonshotAI/Kimi-Vendor-Verifier)."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+license = { text = "MIT" }
+authors = [{ name = "glm53-vendor-verifier contributors" }]
+keywords = ["glm-5.3", "glm", "zhipu", "vendor", "verifier", "llm", "api"]
+
+[project.scripts]
+glm53-verify = "glm53_verifier.cli:main"
+glm53-verify-params = "glm53_verifier.param_cli:main"
+
+[tool.setuptools.packages.find]
+include = ["glm53_verifier*"]
